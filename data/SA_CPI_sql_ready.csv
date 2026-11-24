@@ -1,0 +1,173 @@
+date,year,month_number,month_name,cpi_index,yoy_inflation_pct,mom_change_pct,inflation_band,phase,country,reference_period
+2012-01-01,2012,1,January,52.7,,,No data,Pre-COVID,South Africa,Dec-24
+2012-02-01,2012,2,February,53.0,,0.57,No data,Pre-COVID,South Africa,Dec-24
+2012-03-01,2012,3,March,53.6,,1.13,No data,Pre-COVID,South Africa,Dec-24
+2012-04-01,2012,4,April,53.9,,0.56,No data,Pre-COVID,South Africa,Dec-24
+2012-05-01,2012,5,May,53.9,,0.0,No data,Pre-COVID,South Africa,Dec-24
+2012-06-01,2012,6,June,54.1,,0.37,No data,Pre-COVID,South Africa,Dec-24
+2012-07-01,2012,7,July,54.1,,0.0,No data,Pre-COVID,South Africa,Dec-24
+2012-08-01,2012,8,August,54.4,,0.55,No data,Pre-COVID,South Africa,Dec-24
+2012-09-01,2012,9,September,54.8,,0.74,No data,Pre-COVID,South Africa,Dec-24
+2012-10-01,2012,10,October,55.2,,0.73,No data,Pre-COVID,South Africa,Dec-24
+2012-11-01,2012,11,November,55.3,,0.18,No data,Pre-COVID,South Africa,Dec-24
+2012-12-01,2012,12,December,55.5,,0.36,No data,Pre-COVID,South Africa,Dec-24
+2013-01-01,2013,1,January,55.7,5.69,0.36,Within target,Pre-COVID,South Africa,Dec-24
+2013-02-01,2013,2,February,56.2,6.04,0.9,Above target,Pre-COVID,South Africa,Dec-24
+2013-03-01,2013,3,March,56.9,6.16,1.25,Above target,Pre-COVID,South Africa,Dec-24
+2013-04-01,2013,4,April,57.0,5.75,0.18,Within target,Pre-COVID,South Africa,Dec-24
+2013-05-01,2013,5,May,56.9,5.57,-0.18,Within target,Pre-COVID,South Africa,Dec-24
+2013-06-01,2013,6,June,57.0,5.36,0.18,Within target,Pre-COVID,South Africa,Dec-24
+2013-07-01,2013,7,July,57.6,6.47,1.05,Above target,Pre-COVID,South Africa,Dec-24
+2013-08-01,2013,8,August,57.8,6.25,0.35,Above target,Pre-COVID,South Africa,Dec-24
+2013-09-01,2013,9,September,58.1,6.02,0.52,Above target,Pre-COVID,South Africa,Dec-24
+2013-10-01,2013,10,October,58.2,5.43,0.17,Within target,Pre-COVID,South Africa,Dec-24
+2013-11-01,2013,11,November,58.3,5.42,0.17,Within target,Pre-COVID,South Africa,Dec-24
+2013-12-01,2013,12,December,58.4,5.23,0.17,Within target,Pre-COVID,South Africa,Dec-24
+2014-01-01,2014,1,January,58.8,5.57,0.68,Within target,Pre-COVID,South Africa,Dec-24
+2014-02-01,2014,2,February,59.5,5.87,1.19,Within target,Pre-COVID,South Africa,Dec-24
+2014-03-01,2014,3,March,60.2,5.8,1.18,Within target,Pre-COVID,South Africa,Dec-24
+2014-04-01,2014,4,April,60.6,6.32,0.66,Above target,Pre-COVID,South Africa,Dec-24
+2014-05-01,2014,5,May,60.7,6.68,0.17,Above target,Pre-COVID,South Africa,Dec-24
+2014-06-01,2014,6,June,60.9,6.84,0.33,Above target,Pre-COVID,South Africa,Dec-24
+2014-07-01,2014,7,July,61.4,6.6,0.82,Above target,Pre-COVID,South Africa,Dec-24
+2014-08-01,2014,8,August,61.6,6.57,0.33,Above target,Pre-COVID,South Africa,Dec-24
+2014-09-01,2014,9,September,61.6,6.02,0.0,Above target,Pre-COVID,South Africa,Dec-24
+2014-10-01,2014,10,October,61.7,6.01,0.16,Above target,Pre-COVID,South Africa,Dec-24
+2014-11-01,2014,11,November,61.7,5.83,0.0,Within target,Pre-COVID,South Africa,Dec-24
+2014-12-01,2014,12,December,61.6,5.48,-0.16,Within target,Pre-COVID,South Africa,Dec-24
+2015-01-01,2015,1,January,61.5,4.59,-0.16,Within target,Pre-COVID,South Africa,Dec-24
+2015-02-01,2015,2,February,61.9,4.03,0.65,Within target,Pre-COVID,South Africa,Dec-24
+2015-03-01,2015,3,March,62.7,4.15,1.29,Within target,Pre-COVID,South Africa,Dec-24
+2015-04-01,2015,4,April,63.3,4.46,0.96,Within target,Pre-COVID,South Africa,Dec-24
+2015-05-01,2015,5,May,63.4,4.45,0.16,Within target,Pre-COVID,South Africa,Dec-24
+2015-06-01,2015,6,June,63.7,4.6,0.47,Within target,Pre-COVID,South Africa,Dec-24
+2015-07-01,2015,7,July,64.3,4.72,0.94,Within target,Pre-COVID,South Africa,Dec-24
+2015-08-01,2015,8,August,64.3,4.38,0.0,Within target,Pre-COVID,South Africa,Dec-24
+2015-09-01,2015,9,September,64.3,4.38,0.0,Within target,Pre-COVID,South Africa,Dec-24
+2015-10-01,2015,10,October,64.5,4.54,0.31,Within target,Pre-COVID,South Africa,Dec-24
+2015-11-01,2015,11,November,64.6,4.7,0.16,Within target,Pre-COVID,South Africa,Dec-24
+2015-12-01,2015,12,December,64.8,5.19,0.31,Within target,Pre-COVID,South Africa,Dec-24
+2016-01-01,2016,1,January,65.3,6.18,0.77,Above target,Pre-COVID,South Africa,Dec-24
+2016-02-01,2016,2,February,66.2,6.95,1.38,Above target,Pre-COVID,South Africa,Dec-24
+2016-03-01,2016,3,March,66.8,6.54,0.91,Above target,Pre-COVID,South Africa,Dec-24
+2016-04-01,2016,4,April,67.4,6.48,0.9,Above target,Pre-COVID,South Africa,Dec-24
+2016-05-01,2016,5,May,67.5,6.47,0.15,Above target,Pre-COVID,South Africa,Dec-24
+2016-06-01,2016,6,June,67.9,6.59,0.59,Above target,Pre-COVID,South Africa,Dec-24
+2016-07-01,2016,7,July,68.5,6.53,0.88,Above target,Pre-COVID,South Africa,Dec-24
+2016-08-01,2016,8,August,68.4,6.38,-0.15,Above target,Pre-COVID,South Africa,Dec-24
+2016-09-01,2016,9,September,68.5,6.53,0.15,Above target,Pre-COVID,South Africa,Dec-24
+2016-10-01,2016,10,October,68.8,6.67,0.44,Above target,Pre-COVID,South Africa,Dec-24
+2016-11-01,2016,11,November,69.1,6.97,0.44,Above target,Pre-COVID,South Africa,Dec-24
+2016-12-01,2016,12,December,69.3,6.94,0.29,Above target,Pre-COVID,South Africa,Dec-24
+2017-01-01,2017,1,January,69.8,6.89,0.72,Above target,Pre-COVID,South Africa,Dec-24
+2017-02-01,2017,2,February,70.5,6.5,1.0,Above target,Pre-COVID,South Africa,Dec-24
+2017-03-01,2017,3,March,70.9,6.14,0.57,Above target,Pre-COVID,South Africa,Dec-24
+2017-04-01,2017,4,April,71.0,5.34,0.14,Within target,Pre-COVID,South Africa,Dec-24
+2017-05-01,2017,5,May,71.1,5.33,0.14,Within target,Pre-COVID,South Africa,Dec-24
+2017-06-01,2017,6,June,71.3,5.01,0.28,Within target,Pre-COVID,South Africa,Dec-24
+2017-07-01,2017,7,July,71.4,4.23,0.14,Within target,Pre-COVID,South Africa,Dec-24
+2017-08-01,2017,8,August,71.5,4.53,0.14,Within target,Pre-COVID,South Africa,Dec-24
+2017-09-01,2017,9,September,71.8,4.82,0.42,Within target,Pre-COVID,South Africa,Dec-24
+2017-10-01,2017,10,October,72.1,4.8,0.42,Within target,Pre-COVID,South Africa,Dec-24
+2017-11-01,2017,11,November,72.1,4.34,0.0,Within target,Pre-COVID,South Africa,Dec-24
+2017-12-01,2017,12,December,72.4,4.47,0.42,Within target,Pre-COVID,South Africa,Dec-24
+2018-01-01,2018,1,January,72.8,4.3,0.55,Within target,Pre-COVID,South Africa,Dec-24
+2018-02-01,2018,2,February,73.2,3.83,0.55,Within target,Pre-COVID,South Africa,Dec-24
+2018-03-01,2018,3,March,73.5,3.67,0.41,Within target,Pre-COVID,South Africa,Dec-24
+2018-04-01,2018,4,April,74.0,4.23,0.68,Within target,Pre-COVID,South Africa,Dec-24
+2018-05-01,2018,5,May,74.2,4.36,0.27,Within target,Pre-COVID,South Africa,Dec-24
+2018-06-01,2018,6,June,74.4,4.35,0.27,Within target,Pre-COVID,South Africa,Dec-24
+2018-07-01,2018,7,July,75.0,5.04,0.81,Within target,Pre-COVID,South Africa,Dec-24
+2018-08-01,2018,8,August,74.9,4.76,-0.13,Within target,Pre-COVID,South Africa,Dec-24
+2018-09-01,2018,9,September,75.3,4.87,0.53,Within target,Pre-COVID,South Africa,Dec-24
+2018-10-01,2018,10,October,75.7,4.99,0.53,Within target,Pre-COVID,South Africa,Dec-24
+2018-11-01,2018,11,November,75.8,5.13,0.13,Within target,Pre-COVID,South Africa,Dec-24
+2018-12-01,2018,12,December,75.7,4.56,-0.13,Within target,Pre-COVID,South Africa,Dec-24
+2019-01-01,2019,1,January,75.6,3.85,-0.13,Within target,Pre-COVID,South Africa,Dec-24
+2019-02-01,2019,2,February,76.2,4.1,0.79,Within target,Pre-COVID,South Africa,Dec-24
+2019-03-01,2019,3,March,76.8,4.49,0.79,Within target,Pre-COVID,South Africa,Dec-24
+2019-04-01,2019,4,April,77.2,4.32,0.52,Within target,Pre-COVID,South Africa,Dec-24
+2019-05-01,2019,5,May,77.5,4.45,0.39,Within target,Pre-COVID,South Africa,Dec-24
+2019-06-01,2019,6,June,77.7,4.44,0.26,Within target,Pre-COVID,South Africa,Dec-24
+2019-07-01,2019,7,July,78.0,4.0,0.39,Within target,Pre-COVID,South Africa,Dec-24
+2019-08-01,2019,8,August,78.2,4.41,0.26,Within target,Pre-COVID,South Africa,Dec-24
+2019-09-01,2019,9,September,78.4,4.12,0.26,Within target,Pre-COVID,South Africa,Dec-24
+2019-10-01,2019,10,October,78.4,3.57,0.0,Within target,Pre-COVID,South Africa,Dec-24
+2019-11-01,2019,11,November,78.5,3.56,0.13,Within target,Pre-COVID,South Africa,Dec-24
+2019-12-01,2019,12,December,78.7,3.96,0.25,Within target,Pre-COVID,South Africa,Dec-24
+2020-01-01,2020,1,January,78.9,4.37,0.25,Within target,COVID-19,South Africa,Dec-24
+2020-02-01,2020,2,February,79.6,4.46,0.89,Within target,COVID-19,South Africa,Dec-24
+2020-03-01,2020,3,March,80.0,4.17,0.5,Within target,COVID-19,South Africa,Dec-24
+2020-04-01,2020,4,April,79.5,2.98,-0.63,Below target,COVID-19,South Africa,Dec-24
+2020-05-01,2020,5,May,79.0,1.94,-0.63,Below target,COVID-19,South Africa,Dec-24
+2020-06-01,2020,6,June,79.4,2.19,0.51,Below target,COVID-19,South Africa,Dec-24
+2020-07-01,2020,7,July,80.5,3.21,1.39,Within target,COVID-19,South Africa,Dec-24
+2020-08-01,2020,8,August,80.6,3.07,0.12,Within target,COVID-19,South Africa,Dec-24
+2020-09-01,2020,9,September,80.7,2.93,0.12,Below target,COVID-19,South Africa,Dec-24
+2020-10-01,2020,10,October,81.0,3.32,0.37,Within target,COVID-19,South Africa,Dec-24
+2020-11-01,2020,11,November,81.0,3.18,0.0,Within target,COVID-19,South Africa,Dec-24
+2020-12-01,2020,12,December,81.1,3.05,0.12,Within target,COVID-19,South Africa,Dec-24
+2021-01-01,2021,1,January,81.4,3.17,0.37,Within target,Inflation Surge,South Africa,Dec-24
+2021-02-01,2021,2,February,82.0,3.02,0.74,Within target,Inflation Surge,South Africa,Dec-24
+2021-03-01,2021,3,March,82.5,3.13,0.61,Within target,Inflation Surge,South Africa,Dec-24
+2021-04-01,2021,4,April,83.1,4.53,0.73,Within target,Inflation Surge,South Africa,Dec-24
+2021-05-01,2021,5,May,83.2,5.32,0.12,Within target,Inflation Surge,South Africa,Dec-24
+2021-06-01,2021,6,June,83.4,5.04,0.24,Within target,Inflation Surge,South Africa,Dec-24
+2021-07-01,2021,7,July,84.3,4.72,1.08,Within target,Inflation Surge,South Africa,Dec-24
+2021-08-01,2021,8,August,84.6,4.96,0.36,Within target,Inflation Surge,South Africa,Dec-24
+2021-09-01,2021,9,September,84.8,5.08,0.24,Within target,Inflation Surge,South Africa,Dec-24
+2021-10-01,2021,10,October,85.1,5.06,0.35,Within target,Inflation Surge,South Africa,Dec-24
+2021-11-01,2021,11,November,85.4,5.43,0.35,Within target,Inflation Surge,South Africa,Dec-24
+2021-12-01,2021,12,December,85.9,5.92,0.59,Within target,Inflation Surge,South Africa,Dec-24
+2022-01-01,2022,1,January,86.1,5.77,0.23,Within target,Inflation Surge,South Africa,Dec-24
+2022-02-01,2022,2,February,86.6,5.61,0.58,Within target,Inflation Surge,South Africa,Dec-24
+2022-03-01,2022,3,March,87.5,6.06,1.04,Above target,Inflation Surge,South Africa,Dec-24
+2022-04-01,2022,4,April,88.1,6.02,0.69,Above target,Inflation Surge,South Africa,Dec-24
+2022-05-01,2022,5,May,88.7,6.61,0.68,Above target,Inflation Surge,South Africa,Dec-24
+2022-06-01,2022,6,June,89.6,7.43,1.01,Above target,Inflation Surge,South Africa,Dec-24
+2022-07-01,2022,7,July,91.1,8.07,1.67,Above target,Inflation Surge,South Africa,Dec-24
+2022-08-01,2022,8,August,91.3,7.92,0.22,Above target,Inflation Surge,South Africa,Dec-24
+2022-09-01,2022,9,September,91.4,7.78,0.11,Above target,Inflation Surge,South Africa,Dec-24
+2022-10-01,2022,10,October,91.7,7.76,0.33,Above target,Inflation Surge,South Africa,Dec-24
+2022-11-01,2022,11,November,92.0,7.73,0.33,Above target,Inflation Surge,South Africa,Dec-24
+2022-12-01,2022,12,December,92.4,7.57,0.43,Above target,Inflation Surge,South Africa,Dec-24
+2023-01-01,2023,1,January,92.3,7.2,-0.11,Above target,Recovery,South Africa,Dec-24
+2023-02-01,2023,2,February,93.0,7.39,0.76,Above target,Recovery,South Africa,Dec-24
+2023-03-01,2023,3,March,93.9,7.31,0.97,Above target,Recovery,South Africa,Dec-24
+2023-04-01,2023,4,April,94.3,7.04,0.43,Above target,Recovery,South Africa,Dec-24
+2023-05-01,2023,5,May,94.5,6.54,0.21,Above target,Recovery,South Africa,Dec-24
+2023-06-01,2023,6,June,94.7,5.69,0.21,Within target,Recovery,South Africa,Dec-24
+2023-07-01,2023,7,July,95.4,4.72,0.74,Within target,Recovery,South Africa,Dec-24
+2023-08-01,2023,8,August,95.7,4.82,0.31,Within target,Recovery,South Africa,Dec-24
+2023-09-01,2023,9,September,96.4,5.47,0.73,Within target,Recovery,South Africa,Dec-24
+2023-10-01,2023,10,October,97.3,6.11,0.93,Above target,Recovery,South Africa,Dec-24
+2023-11-01,2023,11,November,97.2,5.65,-0.1,Within target,Recovery,South Africa,Dec-24
+2023-12-01,2023,12,December,97.2,5.19,0.0,Within target,Recovery,South Africa,Dec-24
+2024-01-01,2024,1,January,97.3,5.42,0.1,Within target,Recovery,South Africa,Dec-24
+2024-02-01,2024,2,February,98.1,5.48,0.82,Within target,Recovery,South Africa,Dec-24
+2024-03-01,2024,3,March,98.9,5.32,0.82,Within target,Recovery,South Africa,Dec-24
+2024-04-01,2024,4,April,99.1,5.09,0.2,Within target,Recovery,South Africa,Dec-24
+2024-05-01,2024,5,May,99.3,5.08,0.2,Within target,Recovery,South Africa,Dec-24
+2024-06-01,2024,6,June,99.4,4.96,0.1,Within target,Recovery,South Africa,Dec-24
+2024-07-01,2024,7,July,99.8,4.61,0.4,Within target,Recovery,South Africa,Dec-24
+2024-08-01,2024,8,August,99.9,4.39,0.1,Within target,Recovery,South Africa,Dec-24
+2024-09-01,2024,9,September,100.0,3.73,0.1,Within target,Recovery,South Africa,Dec-24
+2024-10-01,2024,10,October,100.0,2.77,0.0,Below target,Recovery,South Africa,Dec-24
+2024-11-01,2024,11,November,99.9,2.78,-0.1,Below target,Recovery,South Africa,Dec-24
+2024-12-01,2024,12,December,100.0,2.88,0.1,Below target,Recovery,South Africa,Dec-24
+2025-01-01,2025,1,January,100.3,3.08,0.3,Within target,Recovery,South Africa,Dec-24
+2025-02-01,2025,2,February,101.2,3.16,0.9,Within target,Recovery,South Africa,Dec-24
+2025-03-01,2025,3,March,101.6,2.73,0.4,Below target,Recovery,South Africa,Dec-24
+2025-04-01,2025,4,April,101.9,2.83,0.3,Below target,Recovery,South Africa,Dec-24
+2025-05-01,2025,5,May,102.1,2.82,0.2,Below target,Recovery,South Africa,Dec-24
+2025-06-01,2025,6,June,102.4,3.02,0.29,Within target,Recovery,South Africa,Dec-24
+2025-07-01,2025,7,July,103.3,3.51,0.88,Within target,Recovery,South Africa,Dec-24
+2025-08-01,2025,8,August,103.2,3.3,-0.1,Within target,Recovery,South Africa,Dec-24
+2025-09-01,2025,9,September,103.4,3.4,0.19,Within target,Recovery,South Africa,Dec-24
+2025-10-01,2025,10,October,103.5,3.5,0.1,Within target,Recovery,South Africa,Dec-24
+2025-11-01,2025,11,November,103.4,3.5,-0.1,Within target,Recovery,South Africa,Dec-24
+2025-12-01,2025,12,December,103.6,3.6,0.19,Within target,Recovery,South Africa,Dec-24
+2026-01-01,2026,1,January,103.8,3.49,0.19,Within target,Recovery,South Africa,Dec-24
+2026-02-01,2026,2,February,104.2,2.96,0.39,Below target,Recovery,South Africa,Dec-24
+2026-03-01,2026,3,March,104.8,3.15,0.58,Within target,Recovery,South Africa,Dec-24
+2026-04-01,2026,4,April,106.0,4.02,1.15,Within target,Recovery,South Africa,Dec-24
