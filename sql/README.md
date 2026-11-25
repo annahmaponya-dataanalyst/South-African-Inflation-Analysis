@@ -23,7 +23,7 @@ Monthly CPI data for South Africa from the IMF, January 2012 to April 2026 (172 
 - 2012 has no year-on-year figure, because it needs a previous year to compare with. Those 12 months are left out of the inflation averages.
 - 2026 only covers January to April, so its average is not a full-year figure.
 
-## Skills shown (basic level)
+## Skills shown
 SELECT, WHERE, GROUP BY, ORDER BY, LIMIT, COUNT, AVG, MAX, MIN, ROUND, CASE WHEN, JOIN, importing a CSV, and checking and fixing data types.
 
 ## Files
