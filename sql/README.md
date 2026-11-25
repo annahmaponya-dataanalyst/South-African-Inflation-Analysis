@@ -29,3 +29,6 @@ SELECT, WHERE, GROUP BY, ORDER BY, LIMIT, COUNT, AVG, MAX, MIN, ROUND, CASE WHEN
 ## Files
 - `cpi_analysis.sql`: all the queries, with the question and finding above each one
 - `../data/`: the original and the cleaned CSV
+
+## Example result
+![Average inflation by phase](sql_phases.png)
