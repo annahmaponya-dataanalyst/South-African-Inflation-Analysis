@@ -1,2 +1,2 @@
 # data-analyst-portfolio
-Data analysis projects using Excel, SQL and Python
+Data analysis projects using Excel, SQL, Python and Tableau
