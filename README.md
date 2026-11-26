@@ -24,7 +24,7 @@ All four projects ask the same question: how has South African inflation moved s
 - **Checking my work:** I compare results across tools and note what is missing or approximate
 
 ## What I'm learning next
-I'm working on getting more confident with SQL and Python, and I'd like to apply them to agricultural and food data.
+I'm working on getting more confident with SQL and Python.
 
 ## About the data
 Monthly CPI for South Africa from the IMF, January 2012 to April 2026. The raw download was messy, so the Excel project shows how I cleaned it. 2012 has no year-on-year figure and 2026 only covers four months. Each project's README explains this.
