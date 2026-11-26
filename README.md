@@ -16,7 +16,7 @@ The [data](data/) folder holds the cleaned CSV I used for SQL and Python.
 ## One question, four ways
 All four projects ask the same question: how has South African inflation moved since 2012, and how often was it inside the Reserve Bank's 3% to 6% target band? I got the same answers in each tool. For example, inflation was within the band in 106 months, above it in 43 and below it in 11. Yearly averages match across SQL, Python and Excel to within 0.01.
 
-## Skills (basic level)
+## Skills
 - **Excel:** cleaning data with formulas, `IF`, `COUNTIF`, text and date functions, pivot tables, charts
 - **SQL:** `SELECT`, `WHERE`, `GROUP BY`, `ORDER BY`, `LIMIT`, aggregate functions, `CASE WHEN`, `JOIN`
 - **Python:** pandas basics (`read_csv`, `info`, `groupby`, `to_datetime`) and a matplotlib chart
