@@ -1,4 +1,4 @@
-# South Africa Inflation Analysis
+# South African Inflation Analysis
 
 I'm a junior data analyst. This repository holds four small projects that use the same South African inflation data (CPI) in four different tools. Each folder has its own README with the question, what I did and what I found. My contact details are on my CV.
 
